@@ -1,8 +1,27 @@
+# Raw data (too large for git)
 10/
-extraction_cache/
-Papers/
-old/
-.DS_Store
-Plots/
-flow_df_20.csv
 iot_traffic20180410.tgz
+ncsu_data/
+
+# Extracted feature caches
+extraction_cache/
+extraction_cache_ncsu/
+
+# Reference papers/
+Papers/
+
+# Old/scratch files
+old/
+Plots/
+
+# Misc generated files
+flow_df_20.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# macOS
+.DS_Store

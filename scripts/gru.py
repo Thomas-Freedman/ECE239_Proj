@@ -26,7 +26,7 @@ class TimeSeriesGRU(nn.Module):
 
         self.classifier = nn.Sequential(
             nn.Linear(hidden_size, 128),
-            nn.ReLU(inplace=True),
+            nn.ReLU(),
             nn.Dropout(p=dropout),
             nn.Linear(128, num_classes),
         )
@@ -89,11 +89,11 @@ class convGRU(nn.Module):
         self.conv = nn.Sequential(
             nn.Conv1d(input_channels, 32, kernel_size=5, padding=2),
             nn.BatchNorm1d(32),
-            nn.ReLU(inplace=True),
+            nn.ReLU(),
             nn.MaxPool1d(kernel_size=2),
             nn.Conv1d(32, 64, kernel_size=5, padding=2),
             nn.BatchNorm1d(64),
-            nn.ReLU(inplace=True),
+            nn.ReLU(),
             nn.MaxPool1d(kernel_size=2),
         )
 
@@ -107,11 +107,11 @@ class convGRU(nn.Module):
 
         self.classifier = nn.Sequential(
             nn.Linear(hidden_size, 128),
-            nn.ReLU(inplace=True),
+            nn.ReLU(),
             nn.Dropout(p=dropout),
             nn.Linear(128, num_classes),
         )
-    
+
     def _prepare_input(self, x):
         if x.ndim == 2:
             if self.input_channels != 1:

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c ' *)",
+      "Bash(git mv *)",
+      "Bash(grep -v \"^$\")",
+      "Bash(cp /Users/tnfreedman/Desktop/ECE_239AS/ECE239_Proj/Plots/*.png /Users/tnfreedman/Desktop/ECE_239AS/ECE239_Proj/figures/ && ls /Users/tnfreedman/Desktop/ECE_239AS/ECE239_Proj/figures/)",
+      "Bash(git rm *)"
+    ],
+    "additionalDirectories": [
+      "/Users/tnfreedman/Desktop/ECE_239AS/ECE239_Proj/Plots"
+    ]
+  }
+}
